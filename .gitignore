@@ -1,0 +1,9 @@
+# Compilação
+/target
+
+# Cópias de segurança e lixo de editores
+*.bak
+*~
+*.swp
+*.orig
+.DS_Store

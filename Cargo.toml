@@ -1,0 +1,15 @@
+[package]
+name = "bsdbt"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.92"
+description = "BSD Bluetooth Manager: gestor Bluetooth (netgraph) para FreeBSD"
+
+[dependencies]
+gtk = "0.19"
+libc = "0.2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

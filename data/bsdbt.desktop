@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=BSD Bluetooth Manager
+GenericName=Gestor Bluetooth
+Comment=Emparelhar e ligar auriculares Bluetooth (A2DP) no FreeBSD
+Exec=bsdbt
+Icon=bsdbt
+Terminal=false
+Categories=AudioVideo;Audio;
+Keywords=bluetooth;audio;auriculares;headphones;a2dp;
+StartupNotify=true
+StartupWMClass=bsdbt
