@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.92"
 description = "BSD Bluetooth Manager: gestor Bluetooth (netgraph) para FreeBSD"
+license = "BSD-2-Clause"
 
 [dependencies]
 gtk = "0.19"

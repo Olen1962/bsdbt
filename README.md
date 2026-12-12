@@ -61,3 +61,7 @@ Ficheiro `~/.config/bsdbt/config` (permissões 0600), chave=valor:
   `/etc/bluetooth/hosts`.
 - O volume inicial do sink "Bluetooth" é definido em `src/audio.rs`
   (`set-sink-volume`).
+
+## Licença
+
+BSD 2-Clause (ver ficheiro LICENSE).
